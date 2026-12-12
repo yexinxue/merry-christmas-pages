@@ -1228,7 +1228,7 @@
   <!-- Initial Audio Unlock & Cinema Show Start Overlay -->
   <div id="startOverlay" class="start-overlay">
     <div class="start-card">
-      <button id="btnStartShow" class="start-btn" type="button">✦ 点开</button>
+      <button id="btnStartShow" class="start-btn naiwa-start" type="button"><span class="naiwa-en">MERRY CHRISTMAS</span><span class="naiwa-main">百夜大王祝你圣诞快乐</span><span class="naiwa-sub">✦ 点 开 ✦</span></button>
       <div class="start-sub">建议调大音量或佩戴耳机，沉浸体验星尘绽放与魔法音效</div>
     </div>
   </div>
@@ -4200,5 +4200,13 @@ document.addEventListener('DOMContentLoaded',function(){
   });}
 });
 </script>
+<style>
+.start-card{background:transparent!important;border:none!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.naiwa-start{display:flex;flex-direction:column;align-items:center;gap:16px;background:transparent!important;box-shadow:none!important;padding:20px 10px}
+.naiwa-en{font-family:'Great Vibes',cursive;font-size:30px;letter-spacing:.14em;color:#ffd9ec;text-shadow:0 0 18px rgba(255,140,200,.75),0 2px 10px rgba(0,0,0,.6)}
+.naiwa-main{font-family:'Noto Serif SC',serif;font-size:25px;font-weight:600;letter-spacing:.22em;text-indent:.22em;color:#fff;text-shadow:0 0 22px rgba(255,150,210,.85),0 2px 12px rgba(0,0,0,.7);white-space:nowrap}
+.naiwa-sub{font-size:13px;letter-spacing:.5em;text-indent:.5em;color:rgba(255,220,240,.9);padding:9px 22px;border:1px solid rgba(255,190,225,.55);border-radius:999px;background:rgba(255,120,190,.14);box-shadow:0 0 18px rgba(255,120,190,.35);animation:naiwaPulse 2.2s ease-in-out infinite}
+@keyframes naiwaPulse{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.05)}}
+</style>
 </body>
 </html>
