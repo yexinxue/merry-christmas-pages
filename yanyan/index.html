@@ -1228,7 +1228,7 @@
   <!-- Initial Audio Unlock & Cinema Show Start Overlay -->
   <div id="startOverlay" class="start-overlay">
     <div class="start-card">
-      <button id="btnStartShow" class="start-btn" type="button">✨ 点击开启声画演出</button>
+      <button id="btnStartShow" class="start-btn" type="button">✦ 点开</button>
       <div class="start-sub">建议调大音量或佩戴耳机，沉浸体验星尘绽放与魔法音效</div>
     </div>
   </div>
@@ -4190,5 +4190,15 @@
       });
     })();
   </script>
+<style>#toolbar,#drawer{display:none!important}.start-sub{display:none!important}</style>
+<audio id="naiwaBgm" src="bgm.mp3" loop preload="auto"></audio>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var b=document.getElementById('btnStartShow'), a=document.getElementById('naiwaBgm');
+  if(b&&a){b.addEventListener('click',function(){a.play().catch(function(){});
+    setInterval(function(){document.querySelectorAll('audio').forEach(function(x){if(x!==a){x.muted=true;}});},500);
+  });}
+});
+</script>
 </body>
 </html>
